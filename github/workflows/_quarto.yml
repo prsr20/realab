@@ -1,0 +1,11 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "REALab"
+  site-url: "https://prsr20.github.io/realab/"
+
+format:
+  html:
+    theme: cosmo
